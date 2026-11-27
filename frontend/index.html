@@ -1,89 +1,309 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mi Tienda — Gestión de Productos</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Fuente moderna -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    <title>MiTienda | Inicio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
     rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <!-- ===== BARRA DE NAVEGACIÓN (NAVBAR) ===== -->
-  <header class="navbar">
-    <div class="contenedor nav-contenido">
-      <a href="index.html" class="logo"> Mi<strong>Tienda</strong></a>
-      <nav class="nav-links">
-        <a href="index.html">Inicio</a>
-        <a href="#productos">Productos</a>
-        <a href="contacto.html">Contacto</a>
-      </nav>
-    </div>
-  </header>
 
-  <!-- ===== CONTENIDO PRINCIPAL ===== -->
-  <main class="contenedor" id="inicio">
-    <div class="encabezado-principal">
-      <h1>Sistema de Gestión de Productos</h1>
-      <p>Panel de control conectado a MySQL y Express</p>
-    </div>
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header class="navbar">
+        <div class="contenedor nav-contenido">
 
-    <div class="panel-tienda">
-      <!-- SECCIÓN 1: Formulario de Registro -->
-      <section class="tarjeta" id="registro">
-        <h2 id="tituloFormulario">Registrar Producto</h2>
+            <a href="inicio.html" class="logo">
+                Mi<strong>Tienda</strong>
+            </a>
 
-        <form id="formularioProducto">
-          <!-- Campo oculto para almacenar el ID en caso de edición -->
-          <input type="hidden" id="productoId" value="" />
+            <nav class="nav-links">
+                <a href="index.html" class="enlace-activo">Inicio</a>
+                <a href="productos.html">Productos</a>
+                <a href="resenas.html">Reseñas</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
 
-          <div class="campo">
-            <label for="nombre">Nombre del producto:</label>
-            <input type="text" id="nombre" placeholder="Ej: Camiseta básica" required />
-          </div>
-
-          <div class="campo">
-            <label for="precio">Precio ($):</label>
-            <input type="number" id="precio" step="0.01" placeholder="Ej: 25000" required />
-          </div>
-
-          <div class="campo">
-            <label for="stock">Stock (cantidad):</label>
-            <input type="number" id="stock" placeholder="Ej: 10" required />
-          </div>
-
-          <div class="acciones-form">
-            <button type="submit" id="btnGuardar" class="btn btn-guardar">Guardar Producto</button>
-            <button type="button" id="btnCancelar" class="btn btn-cancelar" style="display: none;">Cancelar</button>
-          </div>
-        </form>
-      </section>
-
-      <!-- SECCIÓN 2: Lista de Productos -->
-      <section class="tarjeta" id="productos">
-        <h2>Lista de Productos</h2>
-        <div id="listaProductos" class="lista-productos">
-          <!-- Los productos se cargan desde app.js -->
         </div>
-      </section>
-    </div>
-  </main>
+    </header>
 
-  <!-- ===== PIE DE PÁGINA (FOOTER) ===== -->
-  <footer class="footer">
-    <div class="contenedor footer-contenido">
-      <p>&copy; 2026 Mi Tienda — Proyecto Formativo con Node.js, Express y MySQL.</p>
-    </div>
-  </footer>
 
-  <script src="app.js"></script>
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="inicio-main">
+
+        <!-- PRESENTACIÓN PRINCIPAL -->
+        <section class="portada">
+
+            <div class="portada-contenido">
+
+                <span class="etiqueta-inicio">
+                    INNOVACIÓN Y TECNOLOGÍA
+                </span>
+
+                <h1>
+                    La tecnología que necesitas,
+                    <span>en un solo lugar.</span>
+                </h1>
+
+                <p>
+                    Descubre dispositivos, accesorios y soluciones
+                    tecnológicas diseñadas para conectar tus ideas,
+                    facilitar tus actividades y acompañar tu día a día.
+                </p>
+
+                <a href="index.html" class="btn-inicio">
+                    Explorar productos
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORÍAS -->
+        <section class="seccion-inicio">
+
+            <div class="titulo-inicio">
+                <h2>Explora nuestro mundo tecnológico</h2>
+
+                <p>
+                    Encuentra diferentes opciones para cada una
+                    de tus necesidades.
+                </p>
+            </div>
+
+            <div class="categorias-inicio">
+
+                <article class="categoria-inicio">
+                    <div class="categoria-imagen">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500"
+                            alt="Teléfono inteligente">
+                    </div>
+
+                    <h3>Celulares</h3>
+
+                    <p>
+                        Tecnología, conectividad y entretenimiento
+                        al alcance de tu mano.
+                    </p>
+                </article>
+
+
+                <article class="categoria-inicio">
+                    <div class="categoria-imagen">
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500"
+                            alt="Computador portátil">
+                    </div>
+
+                    <h3>Computadores</h3>
+
+                    <p>
+                        Equipos para estudiar, trabajar y desarrollar
+                        tus proyectos.
+                    </p>
+                </article>
+
+
+                <article class="categoria-inicio">
+                    <div class="categoria-imagen">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+                            alt="Audífonos tecnológicos">
+                    </div>
+
+                    <h3>Accesorios</h3>
+
+                    <p>
+                        Complementos que mejoran tu experiencia
+                        tecnológica.
+                    </p>
+                </article>
+
+
+                <article class="categoria-inicio">
+                    <div class="categoria-imagen">
+                        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=500"
+                            alt="Consola de videojuegos">
+                    </div>
+
+                    <h3>Gaming</h3>
+
+                    <p>
+                        Descubre equipos y accesorios para
+                        disfrutar tus videojuegos.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOVEDADES TECNOLÓGICAS -->
+        <section class="seccion-inicio novedades-inicio">
+
+            <div class="titulo-inicio">
+                <span class="etiqueta-inicio">
+                    MUNDO TECNOLÓGICO
+                </span>
+
+                <h2>La innovación transforma nuestro mundo</h2>
+
+                <p>
+                    Conoce algunas de las tendencias que están
+                    cambiando nuestra forma de vivir.
+                </p>
+            </div>
+
+
+            <div class="novedades-grid">
+
+                <article class="novedad-inicio">
+
+                    <h3>Inteligencia artificial</h3>
+
+                    <p>
+                        La inteligencia artificial está revolucionando
+                        la tecnología mediante herramientas que
+                        facilitan tareas y optimizan procesos.
+                    </p>
+
+                </article>
+
+
+                <article class="novedad-inicio">
+
+                    <h3>Hogares inteligentes</h3>
+
+                    <p>
+                        Los dispositivos conectados permiten
+                        automatizar diferentes actividades y
+                        mejorar la comodidad en el hogar.
+                    </p>
+
+                </article>
+
+
+                <article class="novedad-inicio">
+
+                    <h3>Conectividad avanzada</h3>
+
+                    <p>
+                        Las nuevas tecnologías de comunicación
+                        permiten conexiones cada vez más rápidas
+                        y eficientes.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- INVITACIÓN A EXPLORAR -->
+        <section class="banner-inicio">
+
+            <div>
+                <span>DESCUBRE NUEVAS POSIBILIDADES</span>
+
+                <h2>
+                    Tu próximo dispositivo favorito
+                    te está esperando.
+                </h2>
+
+                <p>
+                    Explora nuestro catálogo y encuentra
+                    tecnología para tus proyectos, entretenimiento
+                    y actividades diarias.
+                </p>
+
+                <a href="index.html" class="btn-banner">
+                    Conocer productos
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- BENEFICIOS -->
+        <section class="seccion-inicio">
+
+            <div class="titulo-inicio">
+                <h2>Una experiencia pensada para ti</h2>
+
+                <p>
+                    Descubre lo que hace especial nuestra propuesta.
+                </p>
+            </div>
+
+            <div class="beneficios-inicio">
+
+                <article class="beneficio-inicio">
+                    <h3>Variedad de productos</h3>
+
+                    <p>
+                        Diferentes alternativas tecnológicas
+                        para tus necesidades.
+                    </p>
+                </article>
+
+
+                <article class="beneficio-inicio">
+                    <h3>Innovación constante</h3>
+
+                    <p>
+                        Un espacio para descubrir tendencias
+                        y nuevas soluciones.
+                    </p>
+                </article>
+
+
+                <article class="beneficio-inicio">
+                    <h3>Atención personalizada</h3>
+
+                    <p>
+                        Un canal de comunicación para resolver
+                        tus inquietudes.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+
+        <div class="contenedor">
+
+            <a href="inicio.html" class="logo logo-footer">
+                Mi<strong>Tienda</strong>
+            </a>
+
+            <p>
+                Tecnología, innovación y soluciones para tu día a día.
+            </p>
+
+            <p class="copyright-inicio">
+                © 2026 MiTienda. Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
 </body>
 
 </html>

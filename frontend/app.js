@@ -25,7 +25,6 @@ const formContacto = document.getElementById("formularioContacto");
 // Estado en memoria para editar productos y guardar imagen seleccionada en Base64
 let productosMemoria = [];
 
-
 // Imagen SVG por defecto cuando el producto no tiene imagen
 const IMAGEN_POR_DEFECTO =
   "data:image/svg+xml;utf8," +

@@ -12,12 +12,12 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+}
+
     button,
     input,
     textarea,
-    select {
-        font-family: inherit;
-    }
+    select {font-family: inherit;
 }
 
 .contenedor {
@@ -136,18 +136,23 @@ label {
 }
 
 input,
-textarea {
+textarea,
+select {
+    width: 100%;
     font-family: inherit;
     font-size: 0.95rem;
     padding: 10px 12px;
     border: 1px solid #cbd5e1;
     border-radius: 8px;
     outline: none;
+    background-color: #ffffff;
+    color: #1e293b;
     transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 input:focus,
-textarea:focus {
+textarea:focus,
+select:focus {
     border-color: #2563eb;
     box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
@@ -260,6 +265,31 @@ textarea:focus {
 
 .btn-editar:hover {
     background-color: #cbd5e1;
+}
+
+.vista-previa-contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    padding: 15px;
+    max-width: 300px;
+    background-color: #f1f5f9;
+    border-radius: 10px;
+}
+
+#vistaPrevia {
+    width: 100%;
+    max-width: 250px;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+#textoVistaPrevia {
+    font-size: 14px;
+    color: #64748b;
+    text-align: center;
 }
 
 .btn-eliminar {

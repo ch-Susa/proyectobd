@@ -255,13 +255,60 @@ textarea:focus {
     background-color: #cbd5e1;
 }
 
-.btn-eliminar {
-    background-color: #fee2e2;
-    color: #dc2626;
+/* --- Tarjetas y Botón Eliminar en Mensajes --- */
+.lista-mensajes {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
 }
 
-.btn-eliminar:hover {
-    background-color: #fca5a5;
+.tarjeta-mensaje {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #2563eb;
+    border-radius: 10px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.btn-eliminar,
+.btn-eliminar-mensaje {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn-eliminar:hover,
+.btn-eliminar-mensaje:hover {
+    background-color: #dc2626;
+    color: #ffffff;
+    border-color: #dc2626;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(220, 38, 38, 0.22);
+}
+
+.btn-eliminar:active,
+.btn-eliminar-mensaje:active {
+    transform: scale(0.97);
+}
+
+.btn-eliminar:focus-visible,
+.btn-eliminar-mensaje:focus-visible {
+    outline: 3px solid rgba(220, 38, 38, 0.35);
+    outline-offset: 2px;
 }
 
 /* --- Sección Contacto --- */
@@ -304,26 +351,4 @@ textarea:focus {
     .nav-links {
         display: none;
     }
-}
-
-/* Botón eliminar mensaje */
-.btn-eliminar {
-    background-color: #e74c3c;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    padding: 8px 14px;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background-color 0.3s, transform 0.2s;
-}
-
-.btn-eliminar:hover {
-    background-color: #c0392b;
-    transform: scale(1.05);
-}
-
-.btn-eliminar:active {
-    transform: scale(0.97);
 }

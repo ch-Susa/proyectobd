@@ -28,30 +28,35 @@
 
     <main class="contenedor" id="inicio">
         <div class="encabezado-principal">
-      <h1>Sistema de Gestión de Productos</h1>
-      <p>Panel de control conectado a MySQL y Express</p>
+            <h1>Contáctanos</h1>
+            <p>Envía tus consultas o solicitudes conectadas a MySQL y Express</p>
         </div>
 
         <div class="panel-tienda">
             <section class="tarjeta" id="registro">
-                <h2 id="tituloFormulario">Contacto</h2>
+                <h2 id="tituloFormulario">Enviar Mensaje</h2>
 
                 <form id="formularioContacto">
                     <input type="hidden" id="mensajeId" value="" />
 
                     <div class="campo">
-                        <label for="nombre">Nombre</label>
-                        <input type="text" id="nombre" placeholder="Ej: Pepito Pérez" required />
+                        <label for="contactoNombre">Nombre</label>
+                        <input type="text" id="contactoNombre" placeholder="Ej: Pepito Pérez" required />
                     </div>
 
                     <div class="campo">
-                        <label for="correo">Correo</label>
-                        <input type="email" id="correo" placeholder="Ej: nombre@correo.com" required />
+                        <label for="contactoEmail">Correo</label>
+                        <input type="email" id="contactoEmail" placeholder="Ej: nombre@correo.com" required />
                     </div>
 
                     <div class="campo">
-                        <label for="mensaje">Mensaje</label>
-                        <textarea id="mensaje" rows="3" placeholder="Ej: Solicitud técnica" required></textarea>
+                        <label for="contactoAsunto">Asunto</label>
+                        <input type="text" id="contactoAsunto" placeholder="Ej: Solicitud técnica" required />
+                    </div>
+
+                    <div class="campo">
+                        <label for="contactoMensaje">Mensaje</label>
+                        <textarea id="contactoMensaje" rows="3" placeholder="Escribe tu mensaje aquí..." required></textarea>
                     </div>
 
                     <div class="acciones-form">
@@ -65,7 +70,7 @@
 
         <section class="tarjeta" id="mensajes">
             <h2>Lista de Mensajes</h2>
-            <div id="listaMensajes" class="lista-Mensajes">
+            <div id="listaMensajes" class="lista-mensajes">
                 Cargando mensajes...
             </div>
         </section>
